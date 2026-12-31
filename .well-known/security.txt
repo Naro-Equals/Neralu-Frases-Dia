@@ -1,0 +1,5 @@
+Contact: https://github.com/Naro-Equals/Neralu-Frases-Dia/issues
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://naro-equals.github.io/Neralu-Frases-Dia/.well-known/security.txt
+Policy: https://github.com/Naro-Equals/Neralu-Frases-Dia/blob/main/SECURITY.md
